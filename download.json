@@ -1,0 +1,150 @@
+{
+ "real": {
+  "about": "фото и записи настоящей руки, 274 кадра, разметка",
+  "to": "data",
+  "files": [
+   {
+    "name": "real.tar",
+    "sha256": "9da572c1b0d00c6f4fa487157845673692f14826ba6b39babfb85a73b0067ca8",
+    "size": 51170816,
+    "urls": [
+     "https://github.com/Danykrane/so101-text-agent/releases/download/v1.0.0/real.tar"
+    ]
+   }
+  ]
+ },
+ "yoloe": {
+  "about": "детектор YOLOE-26L-seg и текстовая часть (с серверов Ultralytics)",
+  "to": "~/.cache/so101_perception",
+  "files": [
+   {
+    "name": "yoloe-26l-seg.pt",
+    "sha256": "a612d2d505f24e14d87ec82d688b823b6cb600646664f16125ce6c84ce360da9",
+    "size": 79417413,
+    "urls": [
+     "https://github.com/ultralytics/assets/releases/download/v8.4.0/yoloe-26l-seg.pt"
+    ]
+   },
+   {
+    "name": "mobileclip2_b.ts",
+    "sha256": "35d7f213e4d75f38514e4656ad3cb91158bd33e3805d8ac349f23b186f66982f",
+    "size": 253794476,
+    "urls": [
+     "https://github.com/ultralytics/assets/releases/download/v8.4.0/mobileclip2_b.ts"
+    ]
+   }
+  ]
+ },
+ "verifier": {
+  "about": "обученная сеть «взял / положил», главный вариант resnet_color",
+  "to": "cluster/results/verifier/resnet_color",
+  "files": [
+   {
+    "name": "resnet_color_s0.pt",
+    "sha256": "dd73c9518fab269845b14937a4d386dd922cda819cbfe06f535b376c4e6c502d",
+    "size": 90097063,
+    "urls": [
+     "https://github.com/Danykrane/so101-text-agent/releases/download/v1.0.0/resnet_color_s0.pt"
+    ]
+   }
+  ]
+ },
+ "verifier_resnet_gray": {
+  "about": "вариант для сравнения",
+  "to": "cluster/results/verifier/resnet_gray",
+  "files": [
+   {
+    "name": "resnet_gray_s0.pt",
+    "sha256": "8e33eb54444b5a096ef96ed938d57b23f11c8cc810f44f2d511f8a41847d2ecc",
+    "size": 90096813,
+    "urls": [
+     "https://github.com/Danykrane/so101-text-agent/releases/download/v1.0.0/resnet_gray_s0.pt"
+    ]
+   }
+  ]
+ },
+ "verifier_resnet_gray_nogrip": {
+  "about": "вариант для сравнения",
+  "to": "cluster/results/verifier/resnet_gray_nogrip",
+  "files": [
+   {
+    "name": "resnet_gray_nogrip_s0.pt",
+    "sha256": "c54463d9253777023d9e8544f497273536a408ce576ad3b4b2ea0e28a64eaad8",
+    "size": 90098563,
+    "urls": [
+     "https://github.com/Danykrane/so101-text-agent/releases/download/v1.0.0/resnet_gray_nogrip_s0.pt"
+    ]
+   }
+  ]
+ },
+ "verifier_resnet_gray_wrist": {
+  "about": "вариант для сравнения",
+  "to": "cluster/results/verifier/resnet_gray_wrist",
+  "files": [
+   {
+    "name": "resnet_gray_wrist_s0.pt",
+    "sha256": "87f7c1e527d645e4e7850cb36c997499a457227a4c0b16b34c5f7ca13ab91f28",
+    "size": 45052129,
+    "urls": [
+     "https://github.com/Danykrane/so101-text-agent/releases/download/v1.0.0/resnet_gray_wrist_s0.pt"
+    ]
+   }
+  ]
+ },
+ "verifier_small_gray": {
+  "about": "вариант для сравнения",
+  "to": "cluster/results/verifier/small_gray",
+  "files": [
+   {
+    "name": "small_gray_s0.pt",
+    "sha256": "2e5f0c387de10dbaf734234c5d1186c5e191fb8715e421a282050f7b7b222010",
+    "size": 6163587,
+    "urls": [
+     "https://github.com/Danykrane/so101-text-agent/releases/download/v1.0.0/small_gray_s0.pt"
+    ]
+   }
+  ]
+ },
+ "sim_demos": {
+  "about": "900 демонстраций в MuJoCo, формат LeRobot v3",
+  "to": "data/sim",
+  "files": [
+   {
+    "name": "so101_demos_v2.tar",
+    "sha256": "9023842a15c784de645d5d16629c47c2ec0d12cbc0357e34ac79d26af21f0a2a",
+    "size": 573236224,
+    "urls": [
+     "https://github.com/Danykrane/so101-text-agent/releases/download/v1.0.0/so101_demos_v2.tar"
+    ]
+   }
+  ]
+ },
+ "sim_verif": {
+  "about": "1000 эпизодов для верификатора, формат LeRobot v3",
+  "to": "data/sim",
+  "files": [
+   {
+    "name": "so101_verif.tar",
+    "sha256": "7c90926d13bcdf2263bad07ffb51fab3736880dd5f80195eec2f31b62aa44f29",
+    "size": 602441216,
+    "urls": [
+     "https://github.com/Danykrane/so101-text-agent/releases/download/v1.0.0/so101_verif.tar"
+    ]
+   }
+  ]
+ },
+ "sim_verif_small": {
+  "about": "те же 1000 эпизодов кадрами 160×120 для verifier.py",
+  "to": "data/sim/so101_verif",
+  "files": [
+   {
+    "name": "small.npz",
+    "sha256": "3d911c762dc75fae135ea8c6a08eb73cab32ec65290b61718715643f29da34c2",
+    "size": 1698960567,
+    "urls": [
+     "https://github.com/Danykrane/so101-text-agent/releases/download/v1.0.0/so101_verif_small.npz"
+    ]
+   }
+  ]
+ }
+}

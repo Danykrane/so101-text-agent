@@ -1,0 +1,421 @@
+{
+"что": "эксперт, ошибка зрения 5 мм",
+"помеха": "drop",
+"n": 50,
+"успех": 48,
+"доля": 0.96,
+"ci95": [
+0.865,
+0.989
+],
+"подняли": null,
+"по_предметам": {
+"box": "28/28",
+"mandarin": "20/22"
+},
+"медиана_с_успешных": 11.225000000000001,
+"сработала_помеха": 49,
+"шаг_действий": null,
+"эпизоды": [
+{
+"seed": 10000,
+"target": "box",
+"success": true,
+"lifted": null,
+"s": 9.8,
+"fired": true
+},
+{
+"seed": 10008,
+"target": "box",
+"success": true,
+"lifted": null,
+"s": 10.25,
+"fired": true
+},
+{
+"seed": 10016,
+"target": "mandarin",
+"success": false,
+"lifted": null,
+"s": 3.95,
+"fired": false
+},
+{
+"seed": 10024,
+"target": "box",
+"success": true,
+"lifted": null,
+"s": 12.15,
+"fired": true
+},
+{
+"seed": 10032,
+"target": "mandarin",
+"success": true,
+"lifted": null,
+"s": 10.4,
+"fired": true
+},
+{
+"seed": 10040,
+"target": "box",
+"success": true,
+"lifted": null,
+"s": 11.45,
+"fired": true
+},
+{
+"seed": 10048,
+"target": "mandarin",
+"success": true,
+"lifted": null,
+"s": 19.65,
+"fired": true
+},
+{
+"seed": 10001,
+"target": "box",
+"success": true,
+"lifted": null,
+"s": 11.1,
+"fired": true
+},
+{
+"seed": 10009,
+"target": "mandarin",
+"success": true,
+"lifted": null,
+"s": 14.3,
+"fired": true
+},
+{
+"seed": 10017,
+"target": "mandarin",
+"success": true,
+"lifted": null,
+"s": 11.55,
+"fired": true
+},
+{
+"seed": 10025,
+"target": "mandarin",
+"success": true,
+"lifted": null,
+"s": 11.75,
+"fired": true
+},
+{
+"seed": 10033,
+"target": "mandarin",
+"success": true,
+"lifted": null,
+"s": 12.8,
+"fired": true
+},
+{
+"seed": 10041,
+"target": "mandarin",
+"success": true,
+"lifted": null,
+"s": 13.1,
+"fired": true
+},
+{
+"seed": 10049,
+"target": "box",
+"success": true,
+"lifted": null,
+"s": 11.6,
+"fired": true
+},
+{
+"seed": 10002,
+"target": "mandarin",
+"success": true,
+"lifted": null,
+"s": 10.9,
+"fired": true
+},
+{
+"seed": 10010,
+"target": "mandarin",
+"success": true,
+"lifted": null,
+"s": 11.15,
+"fired": true
+},
+{
+"seed": 10018,
+"target": "mandarin",
+"success": true,
+"lifted": null,
+"s": 12.7,
+"fired": true
+},
+{
+"seed": 10026,
+"target": "mandarin",
+"success": true,
+"lifted": null,
+"s": 11.9,
+"fired": true
+},
+{
+"seed": 10034,
+"target": "mandarin",
+"success": true,
+"lifted": null,
+"s": 10.9,
+"fired": true
+},
+{
+"seed": 10042,
+"target": "mandarin",
+"success": true,
+"lifted": null,
+"s": 12.25,
+"fired": true
+},
+{
+"seed": 10003,
+"target": "box",
+"success": true,
+"lifted": null,
+"s": 10.15,
+"fired": true
+},
+{
+"seed": 10011,
+"target": "mandarin",
+"success": false,
+"lifted": null,
+"s": 13.6,
+"fired": true
+},
+{
+"seed": 10019,
+"target": "mandarin",
+"success": true,
+"lifted": null,
+"s": 12.25,
+"fired": true
+},
+{
+"seed": 10027,
+"target": "box",
+"success": true,
+"lifted": null,
+"s": 11.05,
+"fired": true
+},
+{
+"seed": 10035,
+"target": "box",
+"success": true,
+"lifted": null,
+"s": 12.05,
+"fired": true
+},
+{
+"seed": 10043,
+"target": "box",
+"success": true,
+"lifted": null,
+"s": 10.4,
+"fired": true
+},
+{
+"seed": 10004,
+"target": "box",
+"success": true,
+"lifted": null,
+"s": 11.3,
+"fired": true
+},
+{
+"seed": 10012,
+"target": "mandarin",
+"success": true,
+"lifted": null,
+"s": 12.7,
+"fired": true
+},
+{
+"seed": 10020,
+"target": "box",
+"success": true,
+"lifted": null,
+"s": 11.0,
+"fired": true
+},
+{
+"seed": 10028,
+"target": "box",
+"success": true,
+"lifted": null,
+"s": 11.15,
+"fired": true
+},
+{
+"seed": 10036,
+"target": "mandarin",
+"success": true,
+"lifted": null,
+"s": 10.75,
+"fired": true
+},
+{
+"seed": 10044,
+"target": "box",
+"success": true,
+"lifted": null,
+"s": 10.65,
+"fired": true
+},
+{
+"seed": 10005,
+"target": "box",
+"success": true,
+"lifted": null,
+"s": 18.65,
+"fired": true
+},
+{
+"seed": 10013,
+"target": "box",
+"success": true,
+"lifted": null,
+"s": 10.3,
+"fired": true
+},
+{
+"seed": 10021,
+"target": "box",
+"success": true,
+"lifted": null,
+"s": 12.2,
+"fired": true
+},
+{
+"seed": 10029,
+"target": "box",
+"success": true,
+"lifted": null,
+"s": 11.0,
+"fired": true
+},
+{
+"seed": 10037,
+"target": "box",
+"success": true,
+"lifted": null,
+"s": 10.3,
+"fired": true
+},
+{
+"seed": 10045,
+"target": "box",
+"success": true,
+"lifted": null,
+"s": 12.15,
+"fired": true
+},
+{
+"seed": 10006,
+"target": "box",
+"success": true,
+"lifted": null,
+"s": 12.2,
+"fired": true
+},
+{
+"seed": 10014,
+"target": "box",
+"success": true,
+"lifted": null,
+"s": 12.65,
+"fired": true
+},
+{
+"seed": 10022,
+"target": "mandarin",
+"success": true,
+"lifted": null,
+"s": 16.6,
+"fired": true
+},
+{
+"seed": 10030,
+"target": "box",
+"success": true,
+"lifted": null,
+"s": 10.3,
+"fired": true
+},
+{
+"seed": 10038,
+"target": "mandarin",
+"success": true,
+"lifted": null,
+"s": 10.55,
+"fired": true
+},
+{
+"seed": 10046,
+"target": "mandarin",
+"success": true,
+"lifted": null,
+"s": 11.15,
+"fired": true
+},
+{
+"seed": 10007,
+"target": "box",
+"success": true,
+"lifted": null,
+"s": 14.8,
+"fired": true
+},
+{
+"seed": 10015,
+"target": "mandarin",
+"success": true,
+"lifted": null,
+"s": 10.7,
+"fired": true
+},
+{
+"seed": 10023,
+"target": "box",
+"success": true,
+"lifted": null,
+"s": 12.05,
+"fired": true
+},
+{
+"seed": 10031,
+"target": "box",
+"success": true,
+"lifted": null,
+"s": 10.6,
+"fired": true
+},
+{
+"seed": 10039,
+"target": "box",
+"success": true,
+"lifted": null,
+"s": 10.2,
+"fired": true
+},
+{
+"seed": 10047,
+"target": "box",
+"success": true,
+"lifted": null,
+"s": 10.85,
+"fired": true
+}
+]
+}

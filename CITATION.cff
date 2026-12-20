@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Если пригодилось, сошлитесь так."
+title: "so101-text-agent: text commands for the SO-101 robot arm"
+type: software
+authors:
+  - family-names: Gudzenko
+    given-names: Artem
+repository-code: "https://github.com/Danykrane/so101-text-agent"
+license: AGPL-3.0-only
+version: 1.0.0
+date-released: 2026-12-20

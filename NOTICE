@@ -1,0 +1,31 @@
+so101-text-agent
+Copyright (c) 2026 Artem Gudzenko. GNU Affero General Public License v3.0, see LICENSE.
+
+Why AGPL-3.0: agent/perception imports Ultralytics YOLOE, which is AGPL-3.0, so the combined work has to be AGPL-3.0 too.
+Data, images and recordings: CC BY 4.0, see LICENSE-DATA.
+
+Third-party material in this repository
+---------------------------------------
+
+cluster/model/so101_new_calib.urdf, cluster/model/so101_new_calib.xml, cluster/model/assets/*.stl
+  Source:  https://github.com/TheRobotStudio/SO-ARM100, Simulation/SO101
+  License: Apache License 2.0, see cluster/model/LICENSE-SO-ARM100. Included unmodified.
+
+agent/gripper_spheres.json
+  Computed from the STL files above by `python -m agent.planner`.
+
+agent/perception/vocab.npz
+  Text embeddings of object names, computed with the YOLOE text encoder (Ultralytics, AGPL-3.0).
+
+cluster/results/verifier/resnet_*: weights were fine-tuned from the ImageNet ResNet18 of torchvision (BSD-3-Clause).
+
+Not included, downloaded or installed separately
+------------------------------------------------
+
+YOLOE-26L-seg and MobileCLIP2 weights  https://github.com/ultralytics/assets   AGPL-3.0 / see the upstream terms
+Ultralytics                            https://github.com/ultralytics/ultralytics  AGPL-3.0
+LeRobot                                https://github.com/huggingface/lerobot  Apache-2.0
+MuJoCo                                 https://github.com/google-deepmind/mujoco  Apache-2.0
+PyTorch, torchvision                   BSD-3-Clause
+PyQt6                                  GPL-3.0 (compatible with AGPL-3.0)
+pyqtgraph, PyOpenGL, NumPy, OpenCV     MIT, BSD, BSD-3-Clause, Apache-2.0

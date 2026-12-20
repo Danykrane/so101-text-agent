@@ -1,0 +1,6 @@
+{
+ "_comment": "Камера на гриппере (picking.WristCamera). НЕ откалибрована: hfov_deg и offset_ready_mm оценены на глаз. Ориентация проверена: в позе READY [0,-20,20,90,0] верх кадра = +X базы, левый край = +Y. offset_ready_mm: центр камеры относительно точки EE в позе READY, в осях базы, мм.",
+ "hfov_deg": 70.0,
+ "offset_ready_mm": [40.0, 0.0, 60.0],
+ "calibrated": false
+}

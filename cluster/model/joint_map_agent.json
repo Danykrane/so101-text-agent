@@ -1,0 +1,9 @@
+{
+ "_comment": "Нули суставов для агента: URDF-угол = sign * (угол мотора - zero_deg). Оценка зрения по 82 видам камеры на гриппере, записи 2026-12-19; на роботе не проверено. wrist_roll приблизительно. joint_map.json для ручного управления не менялся.",
+ "shoulder_pan": {"sign": 1, "zero_deg": 0.0},
+ "shoulder_lift": {"sign": 1, "zero_deg": 0.75},
+ "elbow_flex": {"sign": 1, "zero_deg": 6.3},
+ "wrist_flex": {"sign": 1, "zero_deg": 1.9},
+ "wrist_roll": {"sign": 1, "zero_deg": 88.0},
+ "gripper": {"sign": 1, "zero_deg": 0.0}
+}

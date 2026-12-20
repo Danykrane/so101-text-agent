@@ -1,0 +1,5 @@
+# Зрение на настоящих кадрах и верификатор. Симулятору не нужно.
+-r requirements.txt
+torch==2.15.0
+torchvision==0.29.2
+ultralytics-opencv-headless==8.4.250

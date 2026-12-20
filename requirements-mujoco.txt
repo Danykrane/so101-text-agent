@@ -1,0 +1,4 @@
+# Сцена MuJoCo, эксперт и сбор наборов: папка cluster/.
+-r requirements-robot.txt
+mujoco==4.2.0
+scikit-learn

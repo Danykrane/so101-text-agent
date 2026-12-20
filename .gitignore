@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+data/*
+!data/real/
+data/real/*
+!data/real/README.md
+*.pt
+*.ts
+token
+*.log
+.mcp.json
+runs/

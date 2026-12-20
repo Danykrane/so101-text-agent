@@ -1,0 +1,7 @@
+# Окно, robotd, агент и симулятор. Python 3.12, macOS или Linux.
+numpy==2.4.6
+opencv-python-headless==4.13.0.92
+PyQt6==6.12.1
+pyqtgraph==0.14.0
+PyOpenGL==3.1.10
+pytest==9.2.0
