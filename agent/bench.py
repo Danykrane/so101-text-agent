@@ -12,6 +12,7 @@ import functools
 import itertools
 import json
 import math
+import os
 import socket
 import subprocess
 import sys
@@ -284,7 +285,9 @@ def show(r: dict) -> None:
 
 
 def many(jobs: list[tuple[str, int]], speed: float, out=None, rigs: int = 8) -> list[dict]:
-    """Прогнать (сценарий, сцена) на нескольких стендах сразу."""
+    """Прогнать (сценарий, сцена) на нескольких стендах сразу. Стендов не больше, чем ядер: на перегруженной машине
+    агент не успевает найти предмет за отведенное время."""
+    rigs = min(rigs, os.cpu_count() or 2, len(jobs))
     queue, results = list(jobs)[::-1], []
 
     def work(_):

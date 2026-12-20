@@ -5,22 +5,19 @@ python download.py            список наборов и размеров
 python download.py real yoloe verifier
 python download.py all
 
-Наборы проекта лежат в релизах этого репозитория. Пока он закрытый, нужен вход `gh auth login`.
+Наборы проекта лежат в релизах этого репозитория.
 Веса YOLOE скачиваются у Ultralytics (AGPL-3.0), здесь их копии нет.
 """
 import hashlib
 import json
 import shutil
-import subprocess
 import sys
 import tarfile
 import tempfile
-import urllib.error
 import urllib.request
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-REPO = "Danykrane/so101-text-agent"
 MANIFEST = json.loads((HERE / "download.json").read_text(encoding="utf-8"))
 
 
@@ -30,16 +27,9 @@ def sha256(path: Path) -> str:
 
 
 def fetch(url: str, out: Path) -> None:
-    """Обычная загрузка; закрытый релиз отвечает 404, тогда через gh."""
     print("  ", url, flush=True)
-    try:
-        with urllib.request.urlopen(url, timeout=60) as r, open(out, "wb") as f:
-            shutil.copyfileobj(r, f, 1 << 20)
-    except urllib.error.HTTPError as e:
-        if e.code != 404 or REPO not in url or not shutil.which("gh"):
-            raise
-        tag, name = url.split("/")[-2:]
-        subprocess.run(["gh", "release", "download", tag, "-R", REPO, "-p", name, "-O", str(out), "--clobber"], check=True)
+    with urllib.request.urlopen(url, timeout=60) as r, open(out, "wb") as f:
+        shutil.copyfileobj(r, f, 1 << 20)
 
 
 def get(name: str) -> None:
